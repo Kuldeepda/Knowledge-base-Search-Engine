@@ -1,1 +1,0 @@
-FastAPI is a modern Python web framework for building APIs. It supports async request handling and automatic OpenAPI documentation. This project exposes endpoints for document ingestion and question answering.
