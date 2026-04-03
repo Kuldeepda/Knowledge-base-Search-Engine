@@ -1,0 +1,1 @@
+Unthink is a knowledge-base search engine. It ingests documents, chunks them, creates embeddings, and stores them in a vector index. Queries are embedded and the most relevant chunks are retrieved to answer questions.
